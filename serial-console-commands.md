@@ -1,1 +1,5 @@
-##  Welcome to the serial-console wiki!
+##  Linux serial-console wiki!
+
+`$ dmesg | egrep --color 'serial|ttyS'`
+
+
