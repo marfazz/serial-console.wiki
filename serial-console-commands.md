@@ -6,6 +6,6 @@ find out information about your serial ports
 
 Display detected system's serial port
 
-`dmesg | grep tty`
+`$ dmesg | grep tty`
 
 
