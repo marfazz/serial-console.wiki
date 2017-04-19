@@ -14,4 +14,9 @@ setserial is a program designed to set and/or report the configuration informati
 
 `# setserial -g /dev/ttyS[0123]`
 
+**For more information see link below:**
+[nixCraft](https://www.cyberciti.biz/hardware/5-linux-unix-commands-for-connecting-to-the-serial-console/)
+
+
+
 
