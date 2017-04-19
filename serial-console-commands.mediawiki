@@ -1,5 +1,7 @@
 ##  Linux serial-console wiki!
 
+You will need a DB9-M cable and a USB to serial cable
+
 find out information about your serial ports
 
 `$ dmesg | egrep --color 'serial|ttyS'`
