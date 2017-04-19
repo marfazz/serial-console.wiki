@@ -16,6 +16,8 @@ setserial is a program designed to set and/or report the configuration informati
 
 `# setserial -g /dev/ttyS[0123]`
 
+Connect to the APU2 from the terminal: `screen /dev/tty.usbserial 115200` (note: your device might be different, look for devices with tty and serial in their name)
+
 **For more information see link below:**
 
 [nixCraft](https://www.cyberciti.biz/hardware/5-linux-unix-commands-for-connecting-to-the-serial-console/)
